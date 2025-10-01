@@ -1,0 +1,39 @@
+html, body{
+    margin: 0;
+    padding: 0;
+}html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Ensures the body takes full viewport height */
+    font-family: 'Arial', sans-serif; /* Clean, modern font */
+    background-color: #f0f2f5; /* Light, neutral background */
+    color: #333; /* Dark text for readability */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center content vertically */
+    align-items: center; /* Center content horizontally */
+}
+
+/* Optional: Add a container for content */
+.container {
+    max-width: 800px; /* Limits content width for readability */
+    padding: 20px;
+    background-color: #ffffff; /* White background for content */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    text-align: center;
+}
+
+/* Style for headings */
+h1 {
+    font-size: 2.5em;
+    color: #1a73e8; /* Vibrant blue for headings */
+    margin-bottom: 20px;
+}
+
+/* Style for paragraphs */
+p {
+    font-size: 1.2em;
+    line-height: 1.6; /* Improves readability */
+    color: #555;
+}
